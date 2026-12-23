@@ -10,9 +10,9 @@ authors:
   - 01a2a196-0f54-730a-8b70-01c1727ef6ce
 tags:
   - Business Analytics
-status: published
+status: draft
 createdAt: '2026-12-23T06:28:46.149Z'
-publishedAt: '2026-12-23T06:31:53.333Z'
+updatedAt: '2026-12-23T06:35:41.525Z'
 slug: business-analytics-tools-complete-guide-to-making-smarter-business-decisions
 redirects: []
 summary: .We created https://businessphobia.com/how-to-analyze-a-business/ to make those questions feel less overwhelming. We explain things simply and use examples, so you can work out what’s right for you and take the next step.
